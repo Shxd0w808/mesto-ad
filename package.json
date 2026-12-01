@@ -1,15 +1,17 @@
 {
   "name": "mesto-ad",
   "version": "1.0.0",
-  "description": "Mesto: form validation and Vite build",
+  "description": "Mesto: server API, form validation and Vite build",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "vite": "^8.4.0"
   }
 }
