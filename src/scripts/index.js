@@ -119,8 +119,7 @@ const handlePreviewPicture = ({ name, link }) => {
   openModalWindow(imageModalWindow);
 };
 
-const handleLikeIcon = (cardId, likeButton, likeCountElement) => {
-  const isLiked = likeButton.classList.contains("card__like-button_is-active");
+const handleLikeIcon = (cardId, likeButton, likeCountElement, isLiked) => {
   changeLikeCardStatus(cardId, isLiked)
     .then((updatedCard) => {
       updateLikeStatus(

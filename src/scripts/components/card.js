@@ -51,9 +51,12 @@ export const createCardElement = (
   }
 
   if (onLikeIcon) {
-    likeButton.addEventListener("click", () =>
-      onLikeIcon(data._id, likeButton, likeCountElement)
-    );
+    likeButton.addEventListener("click", () => {
+      const isLiked = likeButton.classList.contains(
+        "card__like-button_is-active"
+      );
+      onLikeIcon(data._id, likeButton, likeCountElement, isLiked);
+    });
   }
 
   if (onPreviewPicture) {
